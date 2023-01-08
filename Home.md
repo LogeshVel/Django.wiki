@@ -51,6 +51,10 @@ To create new app, we use the manage.py file created by the project
 python manage.py startapp <app_name>
 ```
 
+# Views and URL
+
+![image](https://user-images.githubusercontent.com/69865283/211177872-10541904-f6be-470b-ac9e-8cf1d3302f6c.png)
+
 
 
 
