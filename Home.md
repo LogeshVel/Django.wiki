@@ -55,6 +55,51 @@ python manage.py startapp <app_name>
 
 ![image](https://user-images.githubusercontent.com/69865283/211177872-10541904-f6be-470b-ac9e-8cf1d3302f6c.png)
 
+![image](https://user-images.githubusercontent.com/69865283/211444983-5cdc510b-be8c-49f6-bd65-a631fe1ae983.png)
+
+Connecting a View to a URL with path()
+
+- route
+
+    - String code that contains URL pattern
+
+    - Django will scan the relevant urlpatterns list until it finds a matching string route (e.g /app)
+
+- view
+
+    - Once a matching route is found the view argument connects to a function or view. typically defined in the views.py file of the relevant Django app.
+
+- kwargs
+
+    - Allows us to pass keyword arguments as a dict to the view.
+
+- name
+
+    - Allows us to name a URL in order to refernce it elsewhere in Django
+
+
+Ex:
+
+![image](https://user-images.githubusercontent.com/69865283/211446343-7e24d7ce-3213-4f12-ae6e-6dc9827b64dc.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211446378-d6bdb6b1-348b-498d-838e-da86b1f41ae2.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211446415-28d4393d-1fd3-4bd7-af55-0284ba9ff197.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211446450-7633da08-1fcd-49be-9a28-044a13cfef76.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211446540-21efecf6-242a-4d4a-b1bc-677b41d35a6c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211446625-847d041c-4dfb-498d-9a56-5f047bc9cbe8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211446650-91451337-2f1e-430e-88b7-8b5d7eef0af4.png)
+
+[Views and URL](https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
+
+
+
+
+
 
 
 
