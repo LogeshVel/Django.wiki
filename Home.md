@@ -117,7 +117,7 @@ from django.contrib import admin
 from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls), # domain.com/admin
-    path('app/', include('app.urls')) # domain.com/app_one
+    path('app/', include('app.urls')) # domain.com/app
 ]
 ```
 
