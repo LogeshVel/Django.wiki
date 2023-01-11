@@ -272,7 +272,47 @@ here we have used the reverse funtion to find the url by the name and passing th
 
 Now its more readable then the previous code.
 
+## Template
 
+![image](https://user-images.githubusercontent.com/69865283/211758557-ba253e5d-7679-435e-9d58-2bde612c468d.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211758682-20fe9b03-f7f6-427b-9ae8-9a7fa04c95ac.png)
+
+
+***
+![image](https://user-images.githubusercontent.com/69865283/211758897-26120006-ac48-4403-a97e-a4ea407082af.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211759334-ff953590-dce5-445c-abfc-8dd0abe54d11.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211759437-52c02390-cb36-40fb-998b-85dce4a7415e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211759633-268e8e37-67af-4cd5-ba46-dee9f2bebc3b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211759676-9b51b8db-90ee-49e8-b5f9-7058f6dacdff.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211759730-3ecf67a8-a634-4ce3-a8e7-ce112de84b34.png)
+
+Now that we have
+
+- html folder (templates)
+
+- urls.py pointing
+
+- views function return render(<html_path>)
+
+now tell the Django to where to look the html files
+
+In settings.py there will be a TEMPLATES variable there we need to specify that.
+
+![image](https://user-images.githubusercontent.com/69865283/211761019-80b82fb8-55f4-4aca-bd2e-c9fb1bf28a9b.png)
+
+Luckily, We have BASE_DIR variable which has the base dir path from that we will create our path to template using the os module
+
+![image](https://user-images.githubusercontent.com/69865283/211761262-05f6eeb3-10dc-41b6-a58e-285a927bb4b5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211761353-9f292ff4-4a52-436c-a700-630e10781473.png)
+
+Now we told the Django to look for our Templates folder.
 
 
 
