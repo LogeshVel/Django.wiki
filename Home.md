@@ -157,12 +157,14 @@ urlpatterns = [
 
 ## HttpResponse
 
+[Django HttpRequest Response doc](https://docs.djangoproject.com/en/4.1/ref/request-response/#ref-httpresponse-subclasses)
+
 ![image](https://user-images.githubusercontent.com/69865283/211743450-9cb45259-463f-47df-a52a-ad7a56d0528b.png)
 
 
 ## HttpResponseNotFound
 
-[reference](https://docs.djangoproject.com/en/4.1/topics/http/views/#returning-errors)
+[Docs](https://docs.djangoproject.com/en/4.1/topics/http/views/#returning-errors)
 
 ![image](https://user-images.githubusercontent.com/69865283/211743570-82e8754d-4842-46eb-a03a-34252caba88a.png)
 
