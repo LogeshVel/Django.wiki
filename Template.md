@@ -222,6 +222,8 @@ For this
 
 # Static files
 
+[Static files - Doc](https://docs.djangoproject.com/en/4.1/howto/static-files/)
+
 ![image](https://user-images.githubusercontent.com/69865283/211804928-efad51f2-5a63-4695-b62b-82e61fb7001a.png)
 
 Make sure the settings.py file has the staticfiles app installed (it will be by default)
