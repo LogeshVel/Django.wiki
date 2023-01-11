@@ -129,8 +129,19 @@ now new entry is created in our database
 
 ## Read
 
+[DB Queries - Doc](https://docs.djangoproject.com/en/4.1/topics/db/queries/)
 
+![image](https://user-images.githubusercontent.com/69865283/211857535-3319ce2e-ab26-4bf3-bc6c-e5e5771e7b84.png)
 
+![image](https://user-images.githubusercontent.com/69865283/211857743-109fc21c-343f-43f5-b646-2a0367926aa7.png)
+
+```Patients.object``` is the manager for the Patient table(model)
+
+![image](https://user-images.githubusercontent.com/69865283/211858862-fda4cfcf-8f57-4101-9fa0-4f812e68231a.png)
+
+for more readable while printing the object of the Models we can implement the dunder str method.
+
+![image](https://user-images.githubusercontent.com/69865283/211859308-05304995-1823-4473-be02-acb52df69916.png)
 
 
 
