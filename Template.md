@@ -49,11 +49,39 @@ Now we can create templates under my_app folder (apps folder - specific to that 
 
 # Variables in Templates
 
+Pass the variable object (dict) as the context argument to the render function.
 
+![image](https://user-images.githubusercontent.com/69865283/211784420-79ce775b-6009-498f-bc8d-b84e30dbf949.png)
 
+![image](https://user-images.githubusercontent.com/69865283/211784679-32ceec88-0f0d-40d9-96b4-664e47ad3977.png)
 
+![image](https://user-images.githubusercontent.com/69865283/211784750-6ce42b54-59ab-411e-8866-70e59b264196.png)
 
+we can have as many infos in that context 
 
+![image](https://user-images.githubusercontent.com/69865283/211785180-f982781d-7646-4332-b8b7-af9239bf65f8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211785268-98665956-ba9a-4e42-bf25-70a0f1653d14.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211785331-9bc622e8-5185-47f8-b4cc-ff9904e466e4.png)
+
+Indexing of the list in template
+
+![image](https://user-images.githubusercontent.com/69865283/211785524-8e57499b-667f-4f1c-bc22-a299557b1044.png)
+
+dict
+
+![image](https://user-images.githubusercontent.com/69865283/211785755-3dd2fc12-9c92-4932-8283-4ee1eec9677a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211785846-169a3bfc-9b47-4a1d-99a5-6b421f22ef3c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211785891-3bc63d75-5fec-4517-949d-bb7c305ba58c.png)
+
+## comment in html template
+
+{# ... #}
+
+![image](https://user-images.githubusercontent.com/69865283/211786141-a5f6399c-c192-4499-8f5b-2dcfd6930f21.png)
 
 
 
