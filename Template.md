@@ -179,12 +179,46 @@ if we are using the html file from the apps/templates folder then
 
 # Custom error templates
 
+![image](https://user-images.githubusercontent.com/69865283/211801638-8ed1db01-144e-492d-8be4-a8ac8c3acf71.png)
+
+## custom 404
+
+In the Project level templates create a file named ```404/html``` (it should be named like this but will show how to give custom name later)
+
+![image](https://user-images.githubusercontent.com/69865283/211802107-80971125-4760-4d67-a172-698034c6f550.png)
+
+with this if you try to chk for the page that doesn't exists then again u will see the default 404 page if DEBUG is set to True.
+
+![image](https://user-images.githubusercontent.com/69865283/211802439-98eb1ffa-6f12-48f5-bec0-e54a092847db.png)
+
+set DEBUG to false
+
+![image](https://user-images.githubusercontent.com/69865283/211802527-a9f6e9d2-5053-4648-adbe-33c56172ec02.png)
+
+once debug is set to false we need to give the allowed host (for now allow the localhost)
+
+![image](https://user-images.githubusercontent.com/69865283/211802683-ea965b99-4762-4667-9b14-95aa389eb6fe.png)
+
+now goto the url that doesn't exists we get our custom 404 page
+
+![image](https://user-images.githubusercontent.com/69865283/211802823-fcaf2996-a7cf-46c2-aba4-4b752bcd2028.png)
+
+Now we have overwritten the Django default 404.html file.
 
 
+To give the custom name to the 404.html file 
 
+[Doc - Customizing error views](https://docs.djangoproject.com/en/4.1/topics/http/views/#customizing-error-views)
 
+For this
 
+- we need create new 404 view with our custom 404 file named html template
 
+- in urls.py assign the path to the view in string to the special variable ```handler404```
+
+![image](https://user-images.githubusercontent.com/69865283/211803673-891024d4-bba0-4d94-9526-4e5a4e286c92.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211803921-ae6c9f21-fb51-478d-964c-9689603f5cda.png)
 
 
 
