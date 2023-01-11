@@ -150,6 +150,38 @@ now we have used the anchor tag to move to another page via template url name.
 
 ![image](https://user-images.githubusercontent.com/69865283/211797718-abffba69-c3e7-4eff-9b7c-88504b8849cf.png)
 
+# Template Inheritance
+
+![image](https://user-images.githubusercontent.com/69865283/211799230-7986af0a-cdc7-4a95-ae0d-0bac6a760ea7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211799464-f1123bd9-a565-4bb6-b8a4-03b603adc678.png)
+
+Lets create a template dir in the Project level and place this base.html there.
+
+![image](https://user-images.githubusercontent.com/69865283/211800168-ca860c4b-2eb3-493c-924f-c8f0ace74ef1.png)
+
+now that we are using the Project level template then in the **settings.py** we need to tell the Django where to look for the templates.
+
+![image](https://user-images.githubusercontent.com/69865283/211800915-e431aaf7-89ac-4c8e-bffd-db02fea018ff.png)
+
+
+now use this base.html in our apps/template html files
+
+![image](https://user-images.githubusercontent.com/69865283/211800530-cc073520-82b1-48ec-ad77-7588933e6193.png)
+
+if we are using the html file from the apps/templates folder then 
+
+```html
+{% extends 'my_app:base.html' %}
+```
+
+![image](https://user-images.githubusercontent.com/69865283/211801310-c1037352-eb1c-402d-8548-9bf8eb89c493.png)
+
+# Custom error templates
+
+
+
+
 
 
 
