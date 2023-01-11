@@ -1,0 +1,1 @@
+Django Templates basic setup [check here](https://github.com/LogeshVel/Django/wiki#template)
