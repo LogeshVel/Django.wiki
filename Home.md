@@ -237,7 +237,7 @@ What if the one view function calls other url of the application (in this case u
 
 ![image](https://user-images.githubusercontent.com/69865283/211754673-447eef23-3906-4af6-8741-6ceafbb55f3b.png)
 
-But that url is hardcode...(hardocoded in the sense we will/can dynamically pass that url path but still at the end url path is hardcoded)
+But that url is hardcode...(hardocoded in the sense we will/can dynamically pass that url path but still it is not more readable or backtrace is harder)
 
 what if the url is change in the urls.py or we need to know what that url is indended for so many concerns.
 
@@ -249,7 +249,28 @@ For this issue Django has the solution. Instead of using the url path hardcode w
 ![image](https://user-images.githubusercontent.com/69865283/211755588-efebfe95-3717-429e-b9f0-c78aac500203.png)
 
 
+### URL name
 
+Giving the url a name in the path() function
+
+![image](https://user-images.githubusercontent.com/69865283/211756177-e1eefe07-18eb-4cfb-b827-325d5f69651b.png)
+
+### Reverse
+
+Before
+
+![image](https://user-images.githubusercontent.com/69865283/211756613-c773afc5-ad2e-4370-95ff-502715d72495.png)
+
+
+***
+
+![image](https://user-images.githubusercontent.com/69865283/211756458-7af2b0f1-4570-40bc-beef-ebb1334ea2ca.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211757003-cd9f5b97-6757-4a3c-af6a-0c1eb6301942.png)
+
+here we have used the reverse funtion to find the url by the name and passing the variables(path variables) in either as positional args or kwargs.
+
+Now its more readable then the previous code.
 
 
 
