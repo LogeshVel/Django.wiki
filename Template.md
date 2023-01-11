@@ -83,6 +83,29 @@ dict
 
 ![image](https://user-images.githubusercontent.com/69865283/211786141-a5f6399c-c192-4499-8f5b-2dcfd6930f21.png)
 
+# Filters
+
+[Built-in template tags and filters](https://docs.djangoproject.com/en/4.1/ref/templates/builtins/)
+
+either we can do it in the Python itself but we can also do this filtering in the template side
+
+![image](https://user-images.githubusercontent.com/69865283/211787199-24be295e-bcd5-4406-a176-fee6af198f5b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211787356-052c03a1-f13f-4b56-bf64-8695a754d4c5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211787700-c5beb606-f842-4cba-a177-0825b974e9f7.png)
+
+# Tags
+
+![image](https://user-images.githubusercontent.com/69865283/211791214-3b798ac9-dff3-4934-b4f6-a24ff53a7aa4.png)
+
+## For Loop
+
+
+
+
+
+
 
 
 
