@@ -49,6 +49,8 @@ Now we can create templates under my_app folder (apps folder - specific to that 
 
 # Variables in Templates
 
+```{{ }}```
+
 Pass the variable object (dict) as the context argument to the render function.
 
 ![image](https://user-images.githubusercontent.com/69865283/211784420-79ce775b-6009-498f-bc8d-b84e30dbf949.png)
@@ -97,22 +99,16 @@ either we can do it in the Python itself but we can also do this filtering in th
 
 # Tags
 
+```{% %}```
+
 ![image](https://user-images.githubusercontent.com/69865283/211791214-3b798ac9-dff3-4934-b4f6-a24ff53a7aa4.png)
 
 ## For Loop
 
+![image](https://user-images.githubusercontent.com/69865283/211792428-f42f7ad5-c2f7-4f29-b42c-df551ba4b3bb.png)
 
 
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/69865283/211792245-8fabd052-bc42-4876-8324-085b146360a7.png)
 
 
 
