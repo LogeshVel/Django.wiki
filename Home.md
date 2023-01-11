@@ -155,6 +155,27 @@ urlpatterns = [
 - add the parameter to that view function
 - mention that parameter in the url path in the urlpatterns list
 
+## HttpResponse
+
+![image](https://user-images.githubusercontent.com/69865283/211743450-9cb45259-463f-47df-a52a-ad7a56d0528b.png)
+
+
+## HttpResponseNotFound
+
+[reference](https://docs.djangoproject.com/en/4.1/topics/http/views/#returning-errors)
+
+![image](https://user-images.githubusercontent.com/69865283/211743570-82e8754d-4842-46eb-a03a-34252caba88a.png)
+
+## Http404 
+
+![image](https://user-images.githubusercontent.com/69865283/211743812-c0e6a0e6-aeda-4588-9a1f-836357d8f77f.png)
+
+## Customizing error views
+
+[Docs](https://docs.djangoproject.com/en/4.1/topics/http/views/#customizing-error-views)
+
+![image](https://user-images.githubusercontent.com/69865283/211744178-b10ace73-c63b-46fc-96de-865129ec3c7b.png)
+
 
 
 
