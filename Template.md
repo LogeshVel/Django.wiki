@@ -220,6 +220,34 @@ For this
 
 ![image](https://user-images.githubusercontent.com/69865283/211803921-ae6c9f21-fb51-478d-964c-9689603f5cda.png)
 
+# Static files
+
+![image](https://user-images.githubusercontent.com/69865283/211804928-efad51f2-5a63-4695-b62b-82e61fb7001a.png)
+
+Make sure the settings.py file has the staticfiles app installed (it will be by default)
+
+![image](https://user-images.githubusercontent.com/69865283/211805354-233e227b-3d67-4615-b0c8-3394bad10111.png)
+
+Also, check for the ```STATIC_URL``` variable
+
+![image](https://user-images.githubusercontent.com/69865283/211805497-a1c6fde0-62a0-4699-a1e0-f7e504c5f8f2.png)
+
+the folder structure is similar to the Templates. we can place the static files in the Project level and/or in the app level. (Follow the same folder structure as it is for the template. just instead of the templates/ give static/)
+
+![image](https://user-images.githubusercontent.com/69865283/211806234-2a1050c3-0082-4e93-8518-a017a36b9d67.png)
+
+Now in the template to load the static file we need to do 2 things
+
+- use the load static tag
+
+- and now give the static path
+
+![image](https://user-images.githubusercontent.com/69865283/211806756-376a1260-5a30-4f70-b816-3ca140192c18.png)
+
+
+
+
+
 
 
 
