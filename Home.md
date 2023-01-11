@@ -186,7 +186,7 @@ urlpatterns = [
 
 We want to redirect the user when user enters ```domain.com/app/1``` to ```domain.com/app/first_page```
 
-For this we need to have the view for ```first_page/``` that returns HttpResponse or Template and the need to have the view for ```1/``` that redirects to the specific page.
+For this we need to have the view for ```first_page/``` that returns HttpResponse or Template and then need to have the view for ```1/``` that redirects to the specific page.
 
 ```python
 # app/views.py
