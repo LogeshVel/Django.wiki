@@ -55,6 +55,81 @@ under apps dir there will be a modles.py file there we will be creating our mode
 
 ![image](https://user-images.githubusercontent.com/69865283/211844162-2ee2e207-a811-465a-b50f-da18e33e1225.png)
 
+## migrations
+
+![image](https://user-images.githubusercontent.com/69865283/211849872-09897cd8-b0e7-4b3a-b032-ce21aee7d6f8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211849936-f93b6096-093d-43d2-8de1-8f73502b77da.png)
+
+### makemigration
+
+![image](https://user-images.githubusercontent.com/69865283/211850106-dc9bc01b-53a6-4393-96ae-121ec2ed774e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211850447-8bd40c19-edac-4bfa-9817-a57a90ecb234.png)
+
+### migrate
+
+![image](https://user-images.githubusercontent.com/69865283/211850698-13945997-c98a-4813-99c9-7bec69d63005.png)
+
+### sqlmigrate
+
+![image](https://user-images.githubusercontent.com/69865283/211850820-4d4a5dca-8aff-4af2-8bc1-6f97a9278da4.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211851293-94f11a1c-1796-4369-8f25-61e87e58dc2b.png)
+
+Now inorder to make migration to our app we need to register the app (INSTALL_APPS in settings.py)
+
+once app is created and defined the model then register the app
+
+![image](https://user-images.githubusercontent.com/69865283/211852344-ef67ea25-9631-464d-8b94-aa34ec9c9a88.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211852486-6aae9d07-6f78-42f7-84b3-000427b5c0c4.png)
+
+now makemigrations
+
+![image](https://user-images.githubusercontent.com/69865283/211852688-ee4120b1-db55-401c-a4f9-028a6244f86a.png)
+
+To see the actual SQL statement that created by the makemigration ,use sqlmigration with the app name and the migration number
+
+![image](https://user-images.githubusercontent.com/69865283/211853320-d79b30ce-b1bf-4e4d-a0ef-bfd32bf13e5c.png)
+
+Now run the migrate command to actually execute the migrations
+
+![image](https://user-images.githubusercontent.com/69865283/211853723-19ea599b-0b67-4f1b-a7ac-ca9ab35ac146.png)
+
+# CRUD
+
+## Create
+
+![image](https://user-images.githubusercontent.com/69865283/211854258-e7efca27-2641-421e-b99c-6432660fedff.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211854412-57303448-d277-4694-ab67-f9037885addd.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211854475-707ba4f1-904a-42be-97a7-4723cb48bea7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211854545-4f220a8a-305b-42e7-b2ce-0f9de7b35bdf.png)
+
+To actually read or wrk with datas in the database created using the Django code we can use the shell provided by the manage.py file
+
+![image](https://user-images.githubusercontent.com/69865283/211855350-e1128359-a318-4eaa-9d44-79b6d4334844.png)
+
+**Create object and then insert to the database**
+
+![image](https://user-images.githubusercontent.com/69865283/211855960-f3e93cc0-7ad7-4f70-9ccb-18a8434bcc61.png)
+
+now new entry is created in our database
+
+**Create and save in a single line**
+
+![image](https://user-images.githubusercontent.com/69865283/211856443-f03b43ce-3c2b-4797-9af1-80147591e3be.png)
+
+**Bulk create**
+
+![image](https://user-images.githubusercontent.com/69865283/211857124-f4cce882-c0e2-4943-9d2e-296868cb8ffa.png)
+
+## Read
+
+
 
 
 
