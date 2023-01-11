@@ -143,6 +143,58 @@ for more readable while printing the object of the Models we can implement the d
 
 ![image](https://user-images.githubusercontent.com/69865283/211859308-05304995-1823-4473-be02-acb52df69916.png)
 
+### get() and filter()
+
+[Filter - Doc](https://docs.djangoproject.com/en/4.1/ref/models/querysets/#filter)
+
+![image](https://user-images.githubusercontent.com/69865283/211860204-a51618f8-a178-4af6-a0e2-a5f07b9b525c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211860396-34705ec4-4fe2-4944-b840-735ded795b2e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211860449-273e2add-e16f-48d4-8efe-ccafc736d720.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211861187-6766d365-5b4b-4aeb-8aab-aabdfc15ae23.png)
+
+pk is the Primary Key which created automatically. so we can get based on that.
+
+![image](https://user-images.githubusercontent.com/69865283/211861631-05ba37e3-e5fc-4f0a-96f1-d945f0d5fdae.png)
+
+stacking the filters
+
+![image](https://user-images.githubusercontent.com/69865283/211861769-6b4f7b40-aaa2-41f9-b7ea-8433762fc780.png)
+
+### Q
+
+Query with logical operators in the filters
+
+[Q - Doc](https://docs.djangoproject.com/en/4.1/ref/models/querysets/#q-objects)
+
+![image](https://user-images.githubusercontent.com/69865283/211863033-a6dc31f9-ed45-4ab3-8f18-984b1abcb129.png)
+
+### Filtering with fieldlookups
+
+[Field Lookups - Doc](https://docs.djangoproject.com/en/4.1/ref/models/querysets/#field-lookups)
+
+![image](https://user-images.githubusercontent.com/69865283/211863549-d1ee1b20-33ed-4ea0-9803-2aa208e8ac3d.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211863948-7815c482-edf4-4823-a772-1d49b356929e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211864569-c8913328-6321-4085-b88a-c5f0ea84f045.png)
+
+Even we use greater than or less than we need to use the equal sign
+
+![image](https://user-images.githubusercontent.com/69865283/211864871-d9a82252-dfe1-4a32-96e7-5f1a308ac407.png)
+
+## update
+
+![image](https://user-images.githubusercontent.com/69865283/211866106-6776af66-6314-48f9-9001-b97a304ec587.png)
+
+
+
+
+
+
+
 
 
 
