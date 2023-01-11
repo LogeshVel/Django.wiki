@@ -185,9 +185,80 @@ Even we use greater than or less than we need to use the equal sign
 
 ![image](https://user-images.githubusercontent.com/69865283/211864871-d9a82252-dfe1-4a32-96e7-5f1a308ac407.png)
 
-## update
+## Update
+
+updating existing data and adding new attribute to the model class(adding new column to the table)
+
+### add new field
 
 ![image](https://user-images.githubusercontent.com/69865283/211866106-6776af66-6314-48f9-9001-b97a304ec587.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211866481-9a23521b-35de-4697-aa41-1f654c9dd6b7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211866686-5efcbc73-f0fd-40ec-8929-cfa576594ec6.png)
+
+Here in the below example ```heartrate``` filed is added without the default value and when we run the ```makemigrations``` it asks us to set the default value
+
+![image](https://user-images.githubusercontent.com/69865283/211867369-566d56b9-2751-46d8-b98c-b662618d0ad1.png)
+
+using default values
+
+![image](https://user-images.githubusercontent.com/69865283/211867779-a83264b6-0143-46be-91a8-7eb6c8f63805.png)
+
+#### validators 
+
+[Validators - Doc](https://docs.djangoproject.com/en/4.1/ref/validators/)
+
+![image](https://user-images.githubusercontent.com/69865283/211869029-6b7a751a-4e6a-4f82-a172-8c0f67fe1064.png)
+
+Once the default value is set while adding the new field now run the ```makemigrations```
+
+![image](https://user-images.githubusercontent.com/69865283/211869353-270adece-13ad-4c79-a151-295515fb5eeb.png)
+
+Now run ```migration``` to apply changes
+
+![image](https://user-images.githubusercontent.com/69865283/211869588-a00a24ae-d1b4-44db-aa49-1ecee2160013.png)
+
+### update existing entries
+
+![image](https://user-images.githubusercontent.com/69865283/211869846-6893a421-6600-4d9a-8398-791d230c7d1d.png)
+
+get the entry
+
+![image](https://user-images.githubusercontent.com/69865283/211870205-a4b94741-9c71-4e8c-a909-e3d404c7d07e.png)
+
+update and save
+
+![image](https://user-images.githubusercontent.com/69865283/211870537-d0738adf-cc75-4d83-a480-ef20400bca82.png)
+
+verify
+
+![image](https://user-images.githubusercontent.com/69865283/211870635-0b5b557f-331b-49d7-8af1-326163385789.png)
+
+## Delete
+
+Delete is super simple just call .delete()
+
+![image](https://user-images.githubusercontent.com/69865283/211871248-43df4244-0ac4-47d8-a769-4014e270de04.png)
+
+verify
+
+![image](https://user-images.githubusercontent.com/69865283/211871323-f62c9ba2-8e25-45e9-918f-05d23ec52c01.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
