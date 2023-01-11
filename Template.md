@@ -110,6 +110,51 @@ either we can do it in the Python itself but we can also do this filtering in th
 
 ![image](https://user-images.githubusercontent.com/69865283/211792245-8fabd052-bc42-4876-8324-085b146360a7.png)
 
+## if, elif, else
+
+[Doc](https://docs.djangoproject.com/en/4.1/ref/templates/builtins/#if)
+
+![image](https://user-images.githubusercontent.com/69865283/211795152-25095081-634a-45cf-b1fa-e7b33a4c9d91.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/211793651-dfb1ab51-f313-4c50-a25d-b974aa8060f7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211793691-ba57a88a-d04e-4c01-8611-afca0107b293.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211794127-646e0b6f-fc1d-4127-abf4-3c54b4c3b3da.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/211794074-d2838222-0a0a-4fe7-a769-3244d7c8ad69.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211794863-d5f8705e-ee75-4989-a06e-f238d0537606.png)
+
+## URL names
+
+![image](https://user-images.githubusercontent.com/69865283/211796055-b5a937b1-d33a-4cee-aa0d-90afb8a85d54.png)
+
+Special variable ```app_name``` in the app/urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/211796743-bf2a97e6-5b89-4807-8871-b49c8c5adac4.png)
+
+now name the urls in the urlpatterns list
+
+![image](https://user-images.githubusercontent.com/69865283/211796938-487a8fa4-d8a1-41af-a3b1-7e18dd46f791.png)
+
+now in the template use the special variable ```url``` and mention which url to take by giving the ```app_name:url_name``` give the exact spaces that needed.
+
+![image](https://user-images.githubusercontent.com/69865283/211797455-7abe0985-ee36-4398-9f8a-a89a2157fcf8.png)
+
+now we have used the anchor tag to move to another page via template url name.
+
+![image](https://user-images.githubusercontent.com/69865283/211797686-9f33b2dc-4d82-4bc8-be39-61cfaf321537.png)
+
+![image](https://user-images.githubusercontent.com/69865283/211797718-abffba69-c3e7-4eff-9b7c-88504b8849cf.png)
+
+
+
+
+
+
 
 
 
