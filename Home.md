@@ -142,6 +142,10 @@ urlpatterns = [
     # the name pathvar1 and pathvar2 must match the parameter of the given function 
     # ex: domain.com/app/pv1/pv2
 ]
+# we can also specify the data type of the path variable by
+
+# path('<str:pathvar1>/<int:pathvar2>', views.view_fun)
+
 
 # project/urls.py
 from django.contrib import admin
