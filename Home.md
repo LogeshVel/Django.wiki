@@ -182,6 +182,41 @@ urlpatterns = [
 
 ![image](https://user-images.githubusercontent.com/69865283/211744178-b10ace73-c63b-46fc-96de-865129ec3c7b.png)
 
+## HttpResponseRedirect
+
+We want to redirect the user when user enters ```domain.com/app/1``` to ```domain.com/app/first_page```
+
+For this we need to have the view for ```first_page/``` that returns HttpResponse or Template and the need to have the view for ```1/``` that redirects to the specific page.
+
+```python
+# app/views.py
+from django.http import HttpResponse, HttpResponseRedirect
+def view_first_page(request):
+    return HttpResponse("First Page in the app")
+
+def view_redirect(request):
+    return HttpResponseRedirect("first_page/") # here i have hardcoded but we can have the logic to handle and then redirect to the view we want.
+# Also, the path to redirect to can be a fully qualified URL (e.g. 'https://www.domain.com/app/first_page'), an absolute path with no domain (e.g. '/app/first_page'), or even a relative path (e.g. 'first_page/').
+
+
+# apps/urls.py
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('first_page/', views.view_first_page),
+    path('1/', views.view_redirect), # here i have hardcode the path variable as 1 but can make it as variable and then pass to the function view_redirect and then have logiv to direct to the views.
+]
+
+# project/urls.py
+## have the usual urlpatterns list that points to the ```app/```
+```
+
+Flow,
+
+- user types 1/ calls the view_redirect function and then it returns the HttpResponseRedirect() with the path "first_page/" so Django looks for that path in the urlpatterns of app/urls.py and then calls that specific view. **The redirect path must present in the urlpatterns list**.
+
+
 
 
 
