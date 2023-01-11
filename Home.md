@@ -216,6 +216,42 @@ Flow,
 
 - user types 1/ calls the view_redirect function and then it returns the HttpResponseRedirect() with the path "first_page/" so Django looks for that path in the urlpatterns of app/urls.py and then calls that specific view. **The redirect path must present in the urlpatterns list**.
 
+## URL names and Reverse URLs
+
+![image](https://user-images.githubusercontent.com/69865283/211753232-d3b547a1-dba7-433c-bb6f-c6369bb9baf9.png)
+
+to solve this
+
+***
+
+![image](https://user-images.githubusercontent.com/69865283/211753644-1a4d06cc-2c67-4211-8582-5c4cc91697ac.png)
+
+
+***
+
+![image](https://user-images.githubusercontent.com/69865283/211754157-d67b5e75-2e52-4dcd-b55c-204208814ea0.png)
+
+What if the one view function calls other url of the application (in this case use haven't entered the url, one of the views calls other view)
+
+**We could use redirect**
+
+![image](https://user-images.githubusercontent.com/69865283/211754673-447eef23-3906-4af6-8741-6ceafbb55f3b.png)
+
+But that url is hardcode...(hardocoded in the sense we will/can dynamically pass that url path but still at the end url path is hardcoded)
+
+what if the url is change in the urls.py or we need to know what that url is indended for so many concerns.
+
+![image](https://user-images.githubusercontent.com/69865283/211754787-d0cdf4c2-dc92-4c86-8a0c-0e7d89e1d872.png)
+
+
+For this issue Django has the solution. Instead of using the url path hardcode we can have name to resolve to url by the reverse() function
+
+![image](https://user-images.githubusercontent.com/69865283/211755588-efebfe95-3717-429e-b9f0-c78aac500203.png)
+
+
+
+
+
 
 
 
