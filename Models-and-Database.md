@@ -246,29 +246,29 @@ verify
 ![image](https://user-images.githubusercontent.com/69865283/211871323-f62c9ba2-8e25-45e9-918f-05d23ec52c01.png)
 
 
+# Connecting templates and Database models
+
+> Just the basic way but there is more efficient way of using this by Django Class based views
+
+create ```urls.py``` inside the app/ dir and then make the Project urls.py to know the app urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/211960757-f729c48c-05aa-485c-85e4-b7429d0a838b.png)
+
+- apps/urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/211961630-3d9e3b23-8768-4318-82d8-d2a0485d3a91.png)
+
+- apps/views.py
+
+![image](https://user-images.githubusercontent.com/69865283/211961800-c4e0b0a3-2a01-4a30-a089-d4ed06bfb8ef.png)
 
 
+- apps/.html
 
+![image](https://user-images.githubusercontent.com/69865283/211962015-8b120e09-8098-4c14-9160-5b68ec261b88.png)
 
+by sending the objects directly to the template wecould use them as like that the Python object
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/69865283/211962051-6267da05-b886-4793-a925-67948033ec22.png)
 
 
