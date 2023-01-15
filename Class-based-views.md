@@ -36,6 +36,18 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/212548196-04d38422-3fc5-467f-b5f6-847137072a42.png)
 
+![image](https://user-images.githubusercontent.com/69865283/212549571-37db531b-79a1-4425-8558-35f47fad7a6a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212549598-23f70e6e-3842-4a3d-a8ec-13d9f5cc71b4.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212549628-e39505a3-99fe-4fe5-8c71-8dfb95d4de48.png)
+
+- to get the url by the url name. 
+
+![image](https://user-images.githubusercontent.com/69865283/212549934-4c5f5cce-49fc-489a-a23a-64608f6d6fc0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212549824-03113b3c-8bcb-43fb-a722-8be6e3a866ee.png)
+
 
 
 
