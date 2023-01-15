@@ -101,12 +101,76 @@ To use our custom name then inside the Class give the value for the attribute ``
 
 ![image](https://user-images.githubusercontent.com/69865283/212550795-36538f2e-fe57-4ee8-9209-e9eb7135b939.png)
 
+## Detail View
+
+To view to single instance of the model in detail
+
+- views.py
+
+import DetailView
+
+![image](https://user-images.githubusercontent.com/69865283/212551597-938b798e-1cbd-4070-91df-ebe3ee6968c4.png)
+
+and we need to know which entry to display  for that we need to have some sort of indication in the url
+
+![image](https://user-images.githubusercontent.com/69865283/212551698-e55e0061-7a39-499e-a052-fcc9fcce5b4e.png)
+
+the ```pk``` should be given as it is in the url path variable since the DetailView will look for that primary key in the Model entry.
+
+so now in the List view i have included the href to that particular teacher by
+
+![image](https://user-images.githubusercontent.com/69865283/212551939-83ed6b45-3e64-4ca7-a2f0-fe2d7169d2f4.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212551985-78efa5c8-6d1b-4039-8fa7-7f60c5b208c3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212551998-d69593d8-d7c6-4948-bc53-4219921faf48.png)
+
+## Update View
+
+Its kind of mix of the create view with the prefilled with the DetailedView
+
+![image](https://user-images.githubusercontent.com/69865283/212552242-55aeb030-5558-4658-99b2-6d3fd270c181.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212552373-34db546d-4713-4972-a08e-175d19c2f8ae.png)
+
+> If we want to limit the fields that is updated in the create_form then give only that list of field names for the **fields** attribute.
+
+- urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/212552441-91cd83b7-b4df-4363-a28d-02357cc93c83.png)
+
+- adding the anchor in the listview to update
+
+![image](https://user-images.githubusercontent.com/69865283/212552518-74d07f9b-751b-43bb-97c5-0c30b77019e0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212552541-41dcb2f9-413d-47b4-9dec-83c1f0d2f15b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212552616-fa397a6c-6bce-4f00-b6f6-ba0b63246d6e.png)
 
 
+## DeleteView
 
+import the DeleteView in the views.py
 
+![image](https://user-images.githubusercontent.com/69865283/212552916-4644cb5c-6b26-44c4-8923-4547d4b8ea73.png)
 
+delete the entry based on pk and then return to list view. DeleteView has the confirmation form with a button.
 
+- urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/212552894-5340c50d-ea8d-4c37-8dfa-fa4b03694691.png)
+
+- delete template
+
+![image](https://user-images.githubusercontent.com/69865283/212552943-aa6b8221-8fd7-44c0-a604-28d2a95e577b.png)
+
+link the delete in the list view as done for update and detail view
+
+![image](https://user-images.githubusercontent.com/69865283/212553005-29c5b4f1-47e0-4474-bf30-e0ff2f2ef9fc.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212553022-f97fd63b-2cfd-437f-a727-ce814baff8e5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212553036-fc06673c-62c0-4368-b7ed-77684e39d8cb.png)
 
 
 
