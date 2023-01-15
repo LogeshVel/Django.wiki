@@ -30,5 +30,38 @@ outputs
 
 ![image](https://user-images.githubusercontent.com/69865283/212532960-3ebadc15-8652-4e63-bed5-73318b22a1a8.png)
 
+# Django Forms - Template Rendering
+
+![image](https://user-images.githubusercontent.com/69865283/212535501-b2939fbb-ecf5-400b-bbca-826fceccf4db.png)
+
+- Render the form inside a paragraph
+
+![image](https://user-images.githubusercontent.com/69865283/212535579-57bed25e-5f49-4ad3-8fc9-8c1261c46871.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212535586-89f21b73-fa57-4f12-9577-42e6f4e5c215.png)
+
+- We can use the bootstrap to make the form nicer
+
+[Bootstrap - Doc](https://getbootstrap.com/docs/5.3/forms/form-control/)
+
+in the html template ```import the bootstrap css``` and then loop through the Django form fields and place them in a div
+
+![image](https://user-images.githubusercontent.com/69865283/212535812-2188926c-4c9c-469d-b560-438b394d7cec.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212535882-01a79e41-de2e-4273-b208-1f7713ed979a.png)
+
+- used another bootstrap class for the form tag
+
+![image](https://user-images.githubusercontent.com/69865283/212535938-2e51e1a5-39cd-43a3-bf26-a8971546db7f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212535947-0d78d736-2e5a-47c4-a01b-49edf5ab9c34.png)
+
+Choose the bootstrap design u like and then use them.
+
+
+
+
+
+
 
 
