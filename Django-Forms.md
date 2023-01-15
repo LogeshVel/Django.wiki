@@ -58,6 +58,141 @@ in the html template ```import the bootstrap css``` and then loop through the Dj
 
 Choose the bootstrap design u like and then use them.
 
+# Widgets and Styling
+
+![image](https://user-images.githubusercontent.com/69865283/212539527-6aa1da00-2d34-47ea-bf79-da3dec879746.png)
+
+- css
+
+![image](https://user-images.githubusercontent.com/69865283/212539606-61407183-dab9-4fbc-b268-41a3da6836c6.png)
+
+- importing in the html template
+
+![image](https://user-images.githubusercontent.com/69865283/212539685-69c6769c-dbde-41f0-9b19-a98f32654976.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212539697-8ac3b5fc-e8b1-4e3e-8b6d-41d2b8705466.png)
+
+- given the ```myform``` class
+
+![image](https://user-images.githubusercontent.com/69865283/212539720-a0fd5b07-abbe-44b4-8760-cf5632cd078e.png)
+
+- migrate
+
+![image](https://user-images.githubusercontent.com/69865283/212539745-be586924-2b11-4f0a-a5f2-b08a3a17f7c8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212539769-c5edabdc-4cd1-4796-9448-d41f92da8933.png)
+
+## widgets
+
+[Widgets - Doc](https://docs.djangoproject.com/en/4.1/ref/forms/widgets/)
+
+We could specify the widget for the particular field in the Forms Class.
+
+![image](https://user-images.githubusercontent.com/69865283/212540262-0e6af9a9-4d5b-4560-b8a6-7938aa6c6419.png)
+
+
+Also, we have the flexibility to set the HTML attribute with the help of ```attrs```
+
+![image](https://user-images.githubusercontent.com/69865283/212540349-0390418f-3933-4308-a44e-c6befb731a89.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212540427-40cb89f6-3c68-4952-bde1-a2f952669cbe.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212540441-6c6b1591-d6d5-441f-86c8-0370a415e19b.png)
+
+# ModelForm class
+
+[Creating forms from models - Doc](https://docs.djangoproject.com/en/4.1/topics/forms/modelforms/)
+
+![image](https://user-images.githubusercontent.com/69865283/212540689-901a7b87-2689-4e22-bcbc-5836773dd29f.png)
+
+- create model
+
+![image](https://user-images.githubusercontent.com/69865283/212540864-bbbd068d-bdb2-4879-a28e-496386c5b759.png)
+
+- register the model
+
+![image](https://user-images.githubusercontent.com/69865283/212540885-0a3f7adf-d870-489a-a603-7f870f4e29c8.png)
+
+- makemigrations
+
+![image](https://user-images.githubusercontent.com/69865283/212540898-c5793476-d6f6-4352-a6cc-909bec0e66f9.png)
+
+- migrate
+
+![image](https://user-images.githubusercontent.com/69865283/212540913-c6bee695-910f-4da7-b2e8-6d91f5ee04b5.png)
+
+**Now the review model will be in our backend that is DB**
+
+- now in our ```forms.py``` import the Review model for which Form needs to be created
+
+![image](https://user-images.githubusercontent.com/69865283/212541014-7610d8b4-5671-4510-b1ec-b4f7140822cf.png)
+
+in the forms.py just create a Class and in that create a subclass **Meta** with the field _model_ and assign our **Review** model
+
+![image](https://user-images.githubusercontent.com/69865283/212542088-e221beb1-5d09-4a98-bce2-680c90da1951.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212542111-c012b286-7715-4d79-b33a-b47553088440.png)
+
+
+Thats it. Django will create a form based on the Model for us.
+
+- To create a entry in the database with the info provide by the user in the FormModel class, just use ```form.save()```
+
+![image](https://user-images.githubusercontent.com/69865283/212541863-80c2ca00-b7b0-4e9e-98d6-d38e9b38c174.png)
+
+This is will simply create an entry in the db
+
+## Form Model customization
+
+- we can give the custom labels for our Model fields in the form.
+
+![image](https://user-images.githubusercontent.com/69865283/212542204-74456e65-7d57-42ef-8a88-ea15d5bd66d7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212542213-609c6421-5a11-44e6-9bb3-0fa71466009a.png)
+
+### form validators
+
+- if we include the validator for the Models
+
+![image](https://user-images.githubusercontent.com/69865283/212542628-88fd7a7f-afd0-4cbd-9f18-e100e553d23c.png)
+
+> form.is_valid() in the view validates all this
+
+![image](https://user-images.githubusercontent.com/69865283/212542654-0f222a5d-2902-4d86-8b68-9df5a1e92b28.png)
+
+> If the change is done in the model page then run makemigrations and migrate
+
+then if the form validation is failed and if we want to report to user then add the ```{{field.errors}}```
+
+![image](https://user-images.githubusercontent.com/69865283/212543093-b956eb1b-57ee-4d8d-a425-499f83e95dee.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212543174-96efbb94-04b0-4503-a8cf-35b4bad7690b.png)
+
+**To create a custom error message** 
+
+[Form Fields - for err msg](https://docs.djangoproject.com/en/4.1/ref/forms/fields/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
