@@ -172,16 +172,7 @@ then if the form validation is failed and if we want to report to user then add 
 
 [Form Fields - for err msg](https://docs.djangoproject.com/en/4.1/ref/forms/fields/)
 
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/69865283/212543846-32a541f3-e0c7-4dbb-a31e-2af49311c27e.png)
 
 
 
