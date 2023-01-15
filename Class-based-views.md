@@ -19,8 +19,22 @@
 
 ## Form view
 
+### Form
+
+- forms.py
+ 
+![image](https://user-images.githubusercontent.com/69865283/212548115-c0453047-986c-4f35-ad9a-792289178466.png)
+
+- contactform.html
+
+![image](https://user-images.githubusercontent.com/69865283/212548221-3625bb6d-c931-4f1f-b525-ac5ae85cf5d0.png)
+
+
+- views.py
+
 ![image](https://user-images.githubusercontent.com/69865283/212547622-14b796e1-459d-4dd5-a331-5695e7c10bc7.png)
 
+![image](https://user-images.githubusercontent.com/69865283/212548196-04d38422-3fc5-467f-b5f6-847137072a42.png)
 
 
 
