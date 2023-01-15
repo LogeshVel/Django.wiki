@@ -48,6 +48,68 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/212549824-03113b3c-8bcb-43fb-a722-8be6e3a866ee.png)
 
+## Create view
+
+**Create new entry of that model**
+
+![image](https://user-images.githubusercontent.com/69865283/212550072-177babb4-662d-47bc-9e11-0f0bdd04990c.png)
+
+- import the View and the model
+
+![image](https://user-images.githubusercontent.com/69865283/212550192-9802e5bf-312d-4460-a157-00c464f1f5b2.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212550393-e4b0a1f8-dd6c-4409-80b7-4a8959429567.png)
+
+- now we need to create the template with that particular name
+
+![image](https://user-images.githubusercontent.com/69865283/212550354-236b7e29-ca4f-47bf-b78c-475c06906dad.png)
+
+
+- urls
+
+![image](https://user-images.githubusercontent.com/69865283/212550519-cf0a9b8e-eeb0-45fe-af2f-9f6665bbd175.png)
+
+output
+
+![image](https://user-images.githubusercontent.com/69865283/212550501-13a351a1-cec3-42a0-aa4b-154659e4aa8b.png)
+
+## ListView
+
+To list all the entries
+
+![image](https://user-images.githubusercontent.com/69865283/212550637-821eb1c2-cab7-45ce-9840-dceb22922a57.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212550706-fdf3dc7a-5511-45ad-9e24-58eebf2bcb1d.png)
+
+- create the model_list.html 
+
+![image](https://user-images.githubusercontent.com/69865283/212550768-e8d2aaa9-a6d9-4d83-bb3f-faf5daceaf58.png)
+
+Django by default pass the ModelObjects list as a context in a name of ```object_list```.
+
+To use our custom name then inside the Class give the value for the attribute ```context_object_name```
+
+![image](https://user-images.githubusercontent.com/69865283/212551002-d7db073a-5dfd-41bb-8aa5-dfbda492b4d3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/212551021-872533ee-0c38-44a1-8465-01cfa76fc845.png)
+
+> Also we could override the queryset of the default (.all()) provided by the ListView class by 
+
+![image](https://user-images.githubusercontent.com/69865283/212551207-46b91c4b-42c1-49d6-ab3c-2865c725ee97.png)
+
+- connect this view to the url
+
+![image](https://user-images.githubusercontent.com/69865283/212550795-36538f2e-fe57-4ee8-9209-e9eb7135b939.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
