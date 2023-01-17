@@ -315,6 +315,9 @@ Luckily, We have BASE_DIR variable which has the base dir path from that we will
 Now we told the Django to look for our Templates folder.
 
 
+## Redirect view
+
+![image](https://user-images.githubusercontent.com/69865283/212934539-71b0a90e-c257-42de-a4c4-fb22a9c2fe91.png)
 
 
 
