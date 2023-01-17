@@ -272,3 +272,14 @@ by sending the objects directly to the template wecould use them as like that th
 ![image](https://user-images.githubusercontent.com/69865283/211962051-6267da05-b886-4793-a925-67948033ec22.png)
 
 
+***
+
+# Model field based on class atrribute
+
+
+## choices
+
+![image](https://user-images.githubusercontent.com/69865283/212939845-afdeab7a-26e5-472f-a9c0-d463632c0fcb.png)
+
+
+
