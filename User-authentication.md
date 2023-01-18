@@ -134,6 +134,26 @@ inherit the LoginRequiredMixin class
 
 ![image](https://user-images.githubusercontent.com/69865283/213072131-7c0de08f-0e01-4c4f-9b3b-c768707a074d.png)
 
+# user specific page
+
+Class based view that requires login and also it is a Listview. that overwrites the default queryset by using the filter that filters the Model by current user.
+
+![image](https://user-images.githubusercontent.com/69865283/213201607-198a1b4f-b827-49ba-8fb7-75f5faaa6b3a.png)
+
+- urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/213201913-48598c84-ad3d-41a3-911e-55c5078f80fd.png)
+
+- profile.html
+
+![image](https://user-images.githubusercontent.com/69865283/213202449-88731734-828d-478e-b643-0cbf319de390.png)
+
+after login
+
+![image](https://user-images.githubusercontent.com/69865283/213202651-1c0c24d2-b408-4305-ba64-60785cf56f55.png)
+
+
+
 
 
 
