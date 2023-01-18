@@ -1,3 +1,5 @@
+[User authentication - Doc](https://docs.djangoproject.com/en/4.1/topics/auth/)
+
 # accounts/ url
 
 We can add the accounts url in our project urls.py and by including the django builting urls. below you can see the number of variables thats been available by adding the ```accounts/``` url.
@@ -112,6 +114,29 @@ inherit the LoginRequiredMixin class
 - now when i visit the ```create_book/``` page without auth then it will redirect to the login page with the **next** url as the requested url which is **create_book**
 
 ![image](https://user-images.githubusercontent.com/69865283/213069044-dabf3ae5-0c89-4a73-8818-9db995bfa608.png)
+
+
+# user authentication Forms
+
+[Doc](https://docs.djangoproject.com/en/4.1/topics/auth/default/)
+
+## user creation form
+
+![image](https://user-images.githubusercontent.com/69865283/213070794-c3d3134c-3ec0-4d6f-ad55-78265eabe446.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213071019-b40c976b-e56d-4fb3-8a3e-1f5363eb310a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213071402-b89cc586-0d3e-4452-9662-00991f3b7e19.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213071467-fa34e020-2715-416e-ac2b-7373b025932f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213071938-c1cc3d28-c9ff-4723-b1ce-5b22a13f13dc.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213072131-7c0de08f-0e01-4c4f-9b3b-c768707a074d.png)
+
+
+
+
 
 
 
