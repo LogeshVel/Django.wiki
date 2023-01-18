@@ -101,6 +101,11 @@ To use our custom name then inside the Class give the value for the attribute ``
 
 ![image](https://user-images.githubusercontent.com/69865283/212550795-36538f2e-fe57-4ee8-9209-e9eb7135b939.png)
 
+**other example**
+
+![image](https://user-images.githubusercontent.com/69865283/213203574-c6d002ec-61bb-4784-af5a-8e75f547a011.png)
+
+
 ## Detail View
 
 To view to single instance of the model in detail
