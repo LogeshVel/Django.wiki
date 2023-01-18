@@ -41,7 +41,39 @@ it takes to the homepage after the successful auth
 
 Make access to certain page only after success auth of the user.
 
+- After authentication we could get some user infos in the homepage template
 
+![image](https://user-images.githubusercontent.com/69865283/213064670-8e0afb4f-7320-416e-ac1c-14d05c86d3d3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213064854-04fa7dc1-f212-4f13-80e0-69a513433cd5.png)
+
+- note as for now, the auth happens only when u hit the accounts/login page. but if we type the homepage url in the url box then without auth we could access that page. we will fix that later.
+
+## logout
+
+![image](https://user-images.githubusercontent.com/69865283/213065443-982cdf3d-124c-4570-8885-763f25e39a9a.png)
+
+- index.html
+
+to have a logout link and login link with the help of **next** url parameter.
+
+![image](https://user-images.githubusercontent.com/69865283/213066231-bc47e3fc-9987-484b-a4f3-b6de1ee01897.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213066257-afba17ba-a6a2-4d61-bb26-f433b8617db3.png)
+
+once i have clicked the LogOut then it takes to the **next** screen which is the request url itself. which means to the url which requested the logout. the homepage url requested the the logout so after logout it is redirected to the homepage.
+
+![image](https://user-images.githubusercontent.com/69865283/213066522-63042454-98cd-4b0c-9c89-fec36c166ac5.png)
+
+
+- what if the logout has no **next** url given
+
+![image](https://user-images.githubusercontent.com/69865283/213066665-b8de4a8f-8de0-4e11-bfaa-2e9fe2089104.png)
+
+
+no redirection happens only it takes to logout.html (if next url is provided then it will be redirect from the logout.html to that url)
+
+![image](https://user-images.githubusercontent.com/69865283/213066930-0fed72ec-1ba6-4c49-9191-5db8836f69fb.png)
 
 
 
