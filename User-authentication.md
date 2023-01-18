@@ -76,6 +76,47 @@ no redirection happens only it takes to logout.html (if next url is provided the
 ![image](https://user-images.githubusercontent.com/69865283/213066930-0fed72ec-1ba6-4c49-9191-5db8836f69fb.png)
 
 
+## auth user view
+
+### function based view
+
+- my_view (function based view) that is view only by the authnticated user
+
+import the login_required decorator for the function based view only to access by the authenticated user
+
+![image](https://user-images.githubusercontent.com/69865283/213068059-71998c3c-9468-4827-8d00-26bb0a8092f8.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/213068125-e3beb134-36f3-406f-9191-35b8d809f9f1.png)
+
+- template
+
+![image](https://user-images.githubusercontent.com/69865283/213067752-9fbedab2-aa2e-4725-b8d8-0e952ae09e83.png)
+
+- urls.py
+
+![image](https://user-images.githubusercontent.com/69865283/213067841-ab64e3f3-47c1-4d01-b438-52f33f6b3087.png)
+
+When i hit the ```my_view``` page without authenticating then it will redirect to the login page with the **next** parameter as the requested url
+
+![image](https://user-images.githubusercontent.com/69865283/213068333-3c8035e8-acc4-4b19-b29f-b89c8f69b3f6.png)
+
+### class based view
+
+![image](https://user-images.githubusercontent.com/69865283/213068669-e3983717-52bc-4880-ac6a-72d045bad7f8.png)
+
+inherit the LoginRequiredMixin class 
+
+![image](https://user-images.githubusercontent.com/69865283/213068780-8e83cc56-9689-4c5a-bcae-dbdc77db45f3.png)
+
+- now when i visit the ```create_book/``` page without auth then it will redirect to the login page with the **next** url as the requested url which is **create_book**
+
+![image](https://user-images.githubusercontent.com/69865283/213069044-dabf3ae5-0c89-4a73-8818-9db995bfa608.png)
+
+
+
+
+
 
 
 
