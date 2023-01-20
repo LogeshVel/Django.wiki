@@ -150,6 +150,21 @@ now we have used the anchor tag to move to another page via template url name.
 
 ![image](https://user-images.githubusercontent.com/69865283/211797718-abffba69-c3e7-4eff-9b7c-88504b8849cf.png)
 
+
+***
+
+
+### url names with dynamic path variable
+
+![image](https://user-images.githubusercontent.com/69865283/213606166-4f2b266a-2c22-46fa-8c3c-2f033888b5d0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213606226-b25c802a-9535-436f-919f-226f30b13648.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213606274-0b039a7d-e555-4f9d-9156-a8a97ec7bab1.png)
+
+
+
+
 # Template Inheritance
 
 ![image](https://user-images.githubusercontent.com/69865283/211799230-7986af0a-cdc7-4a95-ae0d-0bac6a760ea7.png)
