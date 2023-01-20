@@ -156,6 +156,9 @@ now we have used the anchor tag to move to another page via template url name.
 
 ### url names with dynamic path variable
 
+![image](https://user-images.githubusercontent.com/69865283/213606396-b435a3f5-01ca-4b98-8e81-80cb38c27621.png)
+
+
 ![image](https://user-images.githubusercontent.com/69865283/213606166-4f2b266a-2c22-46fa-8c3c-2f033888b5d0.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/213606226-b25c802a-9535-436f-919f-226f30b13648.png)
