@@ -69,6 +69,18 @@ about to give enter now after typing that filename
 
 > What happend is the value we entered is the query param value and the query param key is the **name** attribute of the input tag so this query param is applied to the url mentioned in the action attribute once we give enter then the url in action + query param (key is the name attribute and the value is the value for this input filed) is requested the GET request as provided by the Form.
 
+## in django
+
+View (home url)
+
+![image](https://user-images.githubusercontent.com/69865283/213752825-9a0968c6-3d04-4bef-a327-560d59fc0040.png)
+
+Query all if no query parameter(?q=value) is passed if passed then find that in the Model and return it back to template
+
+Template (Query template not the home template)
+
+![image](https://user-images.githubusercontent.com/69865283/213752643-3153311c-f836-4303-96f6-b43d6f24c9d6.png)
+
 
 
 
