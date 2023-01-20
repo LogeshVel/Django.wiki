@@ -285,4 +285,7 @@ by sending the objects directly to the template wecould use them as like that th
 
 ![image](https://user-images.githubusercontent.com/69865283/213608668-9a5afee8-8e1d-438d-abd9-7b434ce5ca63.png)
 
+![image](https://user-images.githubusercontent.com/69865283/213608844-f9cfec22-a013-4d99-85b0-af22d34edbc8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/213608929-802f8ba6-509a-41dc-82c2-796f13910af2.png)
 
