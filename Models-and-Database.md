@@ -29,6 +29,13 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/211838928-16696063-6f5d-44a5-960d-26bea40687b9.png)
 
+# Model Fields ordering using Meta class inside model
+
+![image](https://user-images.githubusercontent.com/69865283/213740569-f3aadf63-22e9-4dd8-96ed-ad53679dcdcf.png)
+
+**The - in the list of fields in the ordering varibale is to invert the result. By default the ordering is ascending to make the newest first based on some field (updated and created) then by using '-' gives descending order**
+
+
 # Models and Fields in action
 
 [Database high level - Doc](https://docs.djangoproject.com/en/4.1/ref/settings/#databases)
