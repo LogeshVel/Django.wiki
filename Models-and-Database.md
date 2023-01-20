@@ -281,5 +281,8 @@ by sending the objects directly to the template wecould use them as like that th
 
 ![image](https://user-images.githubusercontent.com/69865283/212939845-afdeab7a-26e5-472f-a9c0-d463632c0fcb.png)
 
+# Querysets
+
+![image](https://user-images.githubusercontent.com/69865283/213608668-9a5afee8-8e1d-438d-abd9-7b434ce5ca63.png)
 
 
