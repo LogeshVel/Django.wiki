@@ -177,10 +177,13 @@ then if the form validation is failed and if we want to report to user then add 
 ![image](https://user-images.githubusercontent.com/69865283/212544006-7f67c756-f26b-4534-8ab0-e771853bcc20.png)
 
 
-# function based view with form and redirect
+# function based view to create with form and redirect
 
 ![image](https://user-images.githubusercontent.com/69865283/213738368-3a13f838-bc54-436f-a5f1-eec3e51bdbfd.png)
 
+# function based view to update the form with prefilled
+
+![image](https://user-images.githubusercontent.com/69865283/213742498-e746616b-cae2-47ed-ba18-d583d87376ae.png)
 
 
 
