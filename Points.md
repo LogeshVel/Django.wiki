@@ -67,7 +67,7 @@ about to give enter now after typing that filename
 
 ![image](https://user-images.githubusercontent.com/69865283/213751839-924d2aa7-d83f-4ca2-bf17-f4b9fe6ec504.png)
 
-
+> What happend is the value we entered is the query param value and the query param key is the **name** attribute of the input tag so this query param is applied to the url mentioned in the action attribute once we give enter then the url in action + query param (key is the name attribute and the value is the value for this input filed) is requested the GET request as provided by the Form.
 
 
 
