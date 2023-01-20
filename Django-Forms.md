@@ -185,6 +185,10 @@ then if the form validation is failed and if we want to report to user then add 
 
 ![image](https://user-images.githubusercontent.com/69865283/213742498-e746616b-cae2-47ed-ba18-d583d87376ae.png)
 
+# function based view to delete the entry from db
+
+![image](https://user-images.githubusercontent.com/69865283/213744568-88d6da75-1767-4274-ab49-a38258143b10.png)
+
 
 
 
